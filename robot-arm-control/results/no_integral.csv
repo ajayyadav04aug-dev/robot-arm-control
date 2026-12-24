@@ -1,0 +1,4 @@
+controller,rms_mm,place_mm
+LQR,22.9,28.91
+MPC,22.9,28.91
+AI (neural net),9.45,12.06
